@@ -1,2 +1,20 @@
-# herramientasbasicas-guzman-francisco
-Análisis de datos sobre años promedio de escolarización (1990–2025): limpieza en Python, informe en Power BI y documentación reproducible.
+# Análisis de Datos: Educación en el Mundo (1990–2025)
+
+**Autor:** Guzmán, Francisco Martín | **Curso:** Herramientas básicas para el Análisis de Datos (UTN BA) | **Cohorte:** Curso 186376
+
+## Objetivo y preguntas
+Este trabajo analiza la evolución de los años promedio de escolarización en adultos (25+) entre 1990 y 2025 a partir de `schooling_limpio.csv` (7.239 registros auditados, separando `Pais` de `Region_o_grupo`):
+1. Cambio temporal 1990–2025 por grupos de ingreso.
+2. Países más escolarizados en 2025 (Alemania, Islandia y Suiza al frente).
+3. Mayor y menor crecimiento absoluto 1990–2025 (Emiratos Árabes Unidos, Malí y Estados Unidos).
+
+## Metodología y estructura del notebook
+El análisis en Google Colab sigue este orden: **Planteamiento del trabajo**, carga con **Numpy** y **Pandas**, revisión de **Base de datos**, **Limpieza de datos** (incluyendo *Validación de rango y valores*), **Exploración y visualización** y **Conclusiones**. En el informe web de Power BI se mantuvo la trazabilidad usando **Promedio** de `PROMEDIO DE AÑOS DE ESCOLARIZACIÓN` (evitando sumas) y la misma distinción entre entidades y regiones; en la comparación 1990–2025 se priorizó la lectura directa de ambos extremos sin cálculos extra en el editor web.
+
+## Repositorio
+- Datos crudos: `data/raw/` | Datos limpios: `data/processed/schooling_limpio.csv` | Notebook: `notebooks/` | Respaldo visual: `dashboard/`
+
+## Enlaces y fuentes
+- **Dashboard en Power BI:** https://app.powerbi.com/links/4eQwpgd3QD?ctid=4c818f79-ab84-4552-9b7c-2fe715b0d0d5&pbi_source=linkShare&bookmarkGuid=362f8f2e-1ed5-41e6-999c-c4fd6351ea48 *(puede requerir login; capturas en `dashboard/`)*
+- **Datos:** UNDP / Our World in Data — *Average years of schooling among adults* (https://ourworldindata.org/)
+- **Documentación:** https://learn.microsoft.com/power-bi/
