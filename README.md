@@ -16,5 +16,5 @@ El análisis en Google Colab sigue este orden: **Planteamiento del trabajo**, ca
 
 ## Enlaces y fuentes
 - **Dashboard en Power BI:** https://app.powerbi.com/links/4eQwpgd3QD?ctid=4c818f79-ab84-4552-9b7c-2fe715b0d0d5&pbi_source=linkShare&bookmarkGuid=362f8f2e-1ed5-41e6-999c-c4fd6351ea48 
-- **Datos:** UNDP / Our World in Data — *Average years of schooling among adults* (https://ourworldindata.org/)
+- **Datos:** UNDP / Our World in Data — *Average years of schooling among adults* ([https://ourworldindata.org/](https://ourworldindata.org/grapher/years-of-schooling?metric_type=average_years_schooling&level=all&sex=both))
 - **Documentación:** https://learn.microsoft.com/power-bi/
