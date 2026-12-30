@@ -15,6 +15,6 @@ El análisis en Google Colab sigue este orden: **Planteamiento del trabajo**, ca
 - Datos crudos: `data/raw/` | Datos limpios: `data/processed/` | Notebook: `notebooks/` |
 
 ## Enlaces y fuentes
-- **Dashboard en Power BI:** https://app.powerbi.com/links/4eQwpgd3QD?ctid=4c818f79-ab84-4552-9b7c-2fe715b0d0d5&pbi_source=linkShare&bookmarkGuid=362f8f2e-1ed5-41e6-999c-c4fd6351ea48 *(puede requerir login; capturas en `dashboard/`)*
+- **Dashboard en Power BI:** https://app.powerbi.com/links/4eQwpgd3QD?ctid=4c818f79-ab84-4552-9b7c-2fe715b0d0d5&pbi_source=linkShare&bookmarkGuid=362f8f2e-1ed5-41e6-999c-c4fd6351ea48 
 - **Datos:** UNDP / Our World in Data — *Average years of schooling among adults* (https://ourworldindata.org/)
 - **Documentación:** https://learn.microsoft.com/power-bi/
