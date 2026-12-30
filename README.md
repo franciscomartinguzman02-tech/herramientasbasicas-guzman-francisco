@@ -12,7 +12,7 @@ Este trabajo analiza la evolución de los años promedio de escolarización en a
 El análisis en Google Colab sigue este orden: **Planteamiento del trabajo**, carga con **Numpy** y **Pandas**, revisión de **Base de datos**, **Limpieza de datos** (incluyendo *Validación de rango y valores*), **Exploración y visualización** y **Conclusiones**. En el informe web de Power BI se mantuvo la trazabilidad usando **Promedio** de `PROMEDIO DE AÑOS DE ESCOLARIZACIÓN` (evitando sumas) y la misma distinción entre entidades y regiones; en la comparación 1990–2025 se priorizó la lectura directa de ambos extremos sin cálculos extra en el editor web.
 
 ## Repositorio
-- Datos crudos: `data/raw/` | Datos limpios: `data/processed/` | Notebook: `notebooks/` | Respaldo visual: `dashboard/`
+- Datos crudos: `data/raw/` | Datos limpios: `data/processed/` | Notebook: `notebooks/` |
 
 ## Enlaces y fuentes
 - **Dashboard en Power BI:** https://app.powerbi.com/links/4eQwpgd3QD?ctid=4c818f79-ab84-4552-9b7c-2fe715b0d0d5&pbi_source=linkShare&bookmarkGuid=362f8f2e-1ed5-41e6-999c-c4fd6351ea48 *(puede requerir login; capturas en `dashboard/`)*
